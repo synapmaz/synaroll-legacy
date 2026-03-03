@@ -1,0 +1,31 @@
+
+#hnav{
+    height: 80px;
+}
+
+#divheader {     
+    display: flex;
+    font-size: 1.2rem;
+    background-color: rgb(32, 129, 226);
+    align-items: center;
+    position: fixed;
+ }
+
+.headerlogo {
+    color: white;
+    margin-left: 40px;
+}
+
+#connect {
+    border-radius: 12px;
+    height: 3rem;
+    width: 10rem;
+    background: #2081e2;
+    border-color: #353840;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    position: sticky;
+    left: 80%;
+}

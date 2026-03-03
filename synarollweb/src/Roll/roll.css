@@ -1,0 +1,96 @@
+#placebet {
+    background: #2081e2;
+    border: none;
+    border-radius: 7px;
+    font-family: "Poppins", sans-serif;
+    display: grid;
+    align-items: center;  
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;  
+    width: 125px;
+    height: 45px;
+    position: relative;
+}
+
+*:focus {
+  outline: none;
+}
+#placebet:disabled,
+#placebet[disabled]{
+  border: 1px solid #999999;
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+}
+
+#betloading {
+	display: none;
+}
+
+#winAmt { 
+  color: white;
+  font-weight: bolder;
+}
+
+#amount {
+    border-radius: 7px;
+    display: flex;
+    border-color: #2081e2;
+    box-shadow: none;
+    background-color: #353840;
+    color: white;
+    width: 150px;
+    text-align: center;
+    height: 30px;
+    font-weight: bold;
+    position: relative;
+    border-style: solid;
+}
+
+
+#perc {
+  -webkit-appearance: none; 
+  appearance: none;
+  width: 250px; 
+  height: 25px;
+  background: white; 
+  border-radius: 7px;
+  border-color: #2081e2;
+  border-style: solid;
+  font-weight: bold;
+  margin: 0 auto;
+}
+
+
+#perc::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  background: #2081e2; 
+  cursor: pointer;
+  border-radius: 7px;
+}
+
+#perc::-moz-range-thumb {
+  width: 25px; 
+  height: 25px;
+  background: #2081e2; 
+  border-radius: 7px;
+  cursor: pointer; 
+}
+
+.divbet {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+} 
+
+#divbet button, label, input {
+  margin: 1rem;
+}
